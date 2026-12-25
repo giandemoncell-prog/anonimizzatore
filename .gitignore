@@ -72,3 +72,7 @@ package_zip.ps1
 # Web UI temp files
 outputs/
 uploads/
+
+# Repo privato del sorgente (vedi salva_sorgente.ps1)
+.git-src/
+salva_sorgente.ps1
